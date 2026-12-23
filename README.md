@@ -1,2 +1,2 @@
 # pixel_vision
-unified asset ecosystem for houdini
+a neurosymbolic organic narrative-based storytelling engine
