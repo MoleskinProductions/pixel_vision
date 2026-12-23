@@ -1,2 +1,2 @@
 # pixel_vision
-a neurosymbolic organic narrative-based storytelling engine
+a triadic neurosymmbolic attentional-narrative storytelling engine
